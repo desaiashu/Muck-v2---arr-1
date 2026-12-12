@@ -1,5 +1,6 @@
 {
   "taa": {
+    "sendMode": "mixed",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -15,6 +16,7 @@
     "monoSource": "sum"
   },
   "tab": {
+    "sendMode": "post",
     "gain": 0.3507519066333771,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -30,6 +32,7 @@
     "monoSource": "sum"
   },
   "tac": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -45,6 +48,7 @@
     "monoSource": "sum"
   },
   "tad": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -60,6 +64,7 @@
     "monoSource": "sum"
   },
   "tae": {
+    "sendMode": "mixed",
     "gain": 0.5956621766090393,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -75,6 +80,7 @@
     "monoSource": "sum"
   },
   "taf": {
+    "sendMode": "post",
     "gain": 0.6025595664978027,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -90,6 +96,7 @@
     "monoSource": "sum"
   },
   "tag": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -105,6 +112,7 @@
     "monoSource": "sum"
   },
   "tah": {
+    "sendMode": "post",
     "gain": 1.9952623844146729,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -120,6 +128,7 @@
     "monoSource": "sum"
   },
   "tai": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -135,6 +144,7 @@
     "monoSource": "sum"
   },
   "taj": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -150,6 +160,7 @@
     "monoSource": "sum"
   },
   "tak": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -165,6 +176,7 @@
     "monoSource": "sum"
   },
   "tal": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -180,6 +192,7 @@
     "monoSource": "sum"
   },
   "tam": {
+    "sendMode": "post",
     "gain": 1.9952623844146729,
     "pan": 0.5600000023841858,
     "inputGainDb": 0.0,
@@ -195,6 +208,7 @@
     "monoSource": "sum"
   },
   "tan": {
+    "sendMode": "mixed",
     "gain": 1.6218101978302002,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -210,6 +224,7 @@
     "monoSource": "sum"
   },
   "tao": {
+    "sendMode": "post",
     "gain": 0.8128304481506348,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -225,6 +240,7 @@
     "monoSource": "sum"
   },
   "tap": {
+    "sendMode": "mixed",
     "gain": 1.778279423713684,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -240,6 +256,7 @@
     "monoSource": "sum"
   },
   "taq": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -255,6 +272,7 @@
     "monoSource": "sum"
   },
   "tar": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -270,6 +288,7 @@
     "monoSource": "sum"
   },
   "tas": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -285,6 +304,7 @@
     "monoSource": "sum"
   },
   "tat": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -300,6 +320,7 @@
     "monoSource": "sum"
   },
   "tau": {
+    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -330,6 +351,7 @@
     "monoSource": "sum"
   },
   "gzo": {
+    "sendMode": "pre",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -345,6 +367,7 @@
     "monoSource": "sum"
   },
   "crc": {
+    "sendMode": "pre",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -375,6 +398,7 @@
     "monoSource": "sum"
   },
   "ffd": {
+    "sendMode": "pre",
     "gain": 1.4125374555587769,
     "pan": 0.0,
     "inputGainDb": 0.0,

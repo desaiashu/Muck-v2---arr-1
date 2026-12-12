@@ -736,7 +736,7 @@
     "raa": {
       "id": "raa",
       "name": "A-Long Reverb",
-      "letter": "",
+      "letter": "A",
       "busIndex": 0,
       "gain": 1.0,
       "pan": -5.960464477539063e-8,
@@ -745,7 +745,7 @@
     "rab": {
       "id": "rab",
       "name": "B-Short Reverb",
-      "letter": "",
+      "letter": "B",
       "busIndex": 1,
       "gain": 1.0,
       "pan": -5.960464477539063e-8,
@@ -754,7 +754,7 @@
     "rac": {
       "id": "rac",
       "name": "C-Delay - Console 1",
-      "letter": "",
+      "letter": "C",
       "busIndex": 2,
       "gain": 1.0,
       "pan": -5.960464477539063e-8,
