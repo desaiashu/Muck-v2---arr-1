@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "id": "nazkdj",
+    "name": "Muck v2 - arr 1",
+    "createdAt": "",
+    "modifiedAt": ""
+  },
+  "markers": {},
+  "regions": {},
+  "engineConfig": {
+    "sampleRate": 48000.0,
+    "bufferSize": 512
+  },
+  "trackAppearance": {},
+  "embeddedTemplates": {},
+  "videoFilePath": null,
+  "spaces": [
+    {
+      "id": "space-jkuxgp",
+      "view": "arrange",
+      "name": "Record",
+      "mixerStage": "record"
+    },
+    {
+      "id": "space-dskcqx",
+      "view": "palette",
+      "name": "Sound Design"
+    },
+    {
+      "id": "space-ucxgdo",
+      "view": "arrange",
+      "name": "Compose",
+      "mixerStage": "compose"
+    },
+    {
+      "id": "space-nkmqut",
+      "view": "arrange",
+      "name": "Mix",
+      "mixerStage": "mix"
+    },
+    {
+      "id": "space-xsxfkx",
+      "view": "arrange",
+      "name": "Master",
+      "mixerStage": "master"
+    },
+    {
+      "id": "space-lyazyc",
+      "view": "perform"
+    },
+    {
+      "id": "space-yczeoc",
+      "view": "custom"
+    }
+  ]
+}

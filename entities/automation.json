@@ -1,0 +1,33 @@
+{
+  "crb": {
+    "id": "crb",
+    "trackId": "tam",
+    "pluginId": "fikh",
+    "sectionId": "kbe",
+    "paramName": "volume",
+    "points": [
+      {
+        "beat": 0.0,
+        "value": 0.3792887926,
+        "interpolation": "linear"
+      },
+      {
+        "beat": 193.3964496441059,
+        "value": 0.3792887926,
+        "interpolation": "linear"
+      },
+      {
+        "beat": 256.0,
+        "value": 0.4456254244,
+        "interpolation": "linear"
+      },
+      {
+        "beat": 260.8757396249584,
+        "value": 0.62946266,
+        "interpolation": "linear"
+      }
+    ],
+    "enabled": true,
+    "defaultValue": 0.3792887926
+  }
+}

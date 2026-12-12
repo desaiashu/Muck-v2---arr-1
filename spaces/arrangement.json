@@ -1,0 +1,422 @@
+{
+  "name": "Muck v2 - arr 1",
+  "bpm": 122.0,
+  "scale": {
+    "division": "12tet",
+    "system": "western",
+    "root": "C",
+    "mode": "chromatic",
+    "justAnchor": false
+  },
+  "timeSigNumerator": 4,
+  "timeSigDenominator": 4,
+  "tracks": {
+    "taa": {
+      "id": "taa",
+      "name": "Kick",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tab": {
+      "id": "tab",
+      "name": "Upper bass",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tac": {
+      "id": "tac",
+      "name": "Bass",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tad": {
+      "id": "tad",
+      "name": "5-Monoment Bass",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tae": {
+      "id": "tae",
+      "name": "6-Surge XT",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "taf": {
+      "id": "taf",
+      "name": "Perc",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tag": {
+      "id": "tag",
+      "name": "Perc",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tah": {
+      "id": "tah",
+      "name": "Shaker",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tai": {
+      "id": "tai",
+      "name": "Shk2",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "taj": {
+      "id": "taj",
+      "name": "Pad",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tak": {
+      "id": "tak",
+      "name": "Low stab",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tal": {
+      "id": "tal",
+      "name": "High stab",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tam": {
+      "id": "tam",
+      "name": "Vox perc",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tan": {
+      "id": "tan",
+      "name": "Vox harm",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tao": {
+      "id": "tao",
+      "name": "Vox lead",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tap": {
+      "id": "tap",
+      "name": "21-guitar_A4_very-long_piano_normal",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "taq": {
+      "id": "taq",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tar": {
+      "id": "tar",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tas": {
+      "id": "tas",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tat": {
+      "id": "tat",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tau": {
+      "id": "tau",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "raa": {
+      "id": "raa",
+      "name": "A-Long Reverb",
+      "trackType": "return",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "rab": {
+      "id": "rab",
+      "name": "B-Short Reverb",
+      "trackType": "return",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "rac": {
+      "id": "rac",
+      "name": "C-Delay - Console 1",
+      "trackType": "return",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "eey": {
+      "id": "eey",
+      "name": "8-Group",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "gzo": {
+      "id": "gzo",
+      "name": "2-Group",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "crc": {
+      "id": "crc",
+      "name": "7-Group",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "gmr": {
+      "id": "gmr",
+      "name": "13-Group",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "ffd": {
+      "id": "ffd",
+      "name": "Vox",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "fhu": {
+      "id": "fhu",
+      "name": "Ambiance",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    }
+  },
+  "trackOrder": [
+    "taa",
+    "gzo",
+    "tab",
+    "tac",
+    "tad",
+    "tae",
+    "crc",
+    "eey",
+    "taf",
+    "tag",
+    "tah",
+    "tai",
+    "gmr",
+    "taj",
+    "tak",
+    "tal",
+    "ffd",
+    "tam",
+    "tan",
+    "tao",
+    "tap",
+    "taq",
+    "fhu",
+    "tar",
+    "tas",
+    "tat",
+    "tau",
+    "raa",
+    "rab",
+    "rac"
+  ],
+  "groups": {
+    "eey": {
+      "id": "eey",
+      "members": [
+        "taf",
+        "tag"
+      ]
+    },
+    "gzo": {
+      "id": "gzo",
+      "members": [
+        "tab",
+        "tac"
+      ]
+    },
+    "crc": {
+      "id": "crc",
+      "members": [
+        "eey",
+        "tah",
+        "tai"
+      ]
+    },
+    "gmr": {
+      "id": "gmr",
+      "members": [
+        "taj",
+        "tak",
+        "tal"
+      ]
+    },
+    "ffd": {
+      "id": "ffd",
+      "members": [
+        "tam",
+        "tan",
+        "tao"
+      ]
+    },
+    "fhu": {
+      "id": "fhu",
+      "members": [
+        "tar",
+        "tas"
+      ]
+    }
+  },
+  "sections": {
+    "kbe": {
+      "id": "kbe",
+      "name": "song",
+      "startBeat": 0.0,
+      "lengthBeats": 672.0,
+      "scale": null,
+      "activeVariation": 0,
+      "variationCount": 0
+    }
+  },
+  "tempoMarkers": [],
+  "keyMarkers": [],
+  "timeSigMarkers": [],
+  "arrangements": [
+    {
+      "id": "arr-1",
+      "name": "Arrangement 1",
+      "trackIds": [],
+      "bird": "bird/arrangement-1.bird"
+    }
+  ],
+  "spatialMode": false,
+  "speakerMaps": {},
+  "speakerLevels": {},
+  "speakerMutes": {},
+  "outputBusGains": {},
+  "outputBusMutes": {}
+}

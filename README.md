@@ -1,0 +1,53 @@
+# Muck v2 - arr 1
+
+A [Songbird](https://tivra.com) project.
+
+| | |
+|---|---|
+| Tempo | 122 BPM |
+| Meter | 4/4 |
+| Tracks | 30 |
+| Clips | 65 |
+| Plugins | 83 |
+| Automation lanes | 1 |
+
+## Tracks
+
+- Kick
+- 2-Group
+- Upper bass
+- Bass
+- 5-Monoment Bass
+- 6-Surge XT
+- 7-Group
+- 8-Group
+- Perc
+- Perc
+- Shaker
+- Shk2
+- 13-Group
+- Pad
+- Low stab
+- High stab
+- Vox
+- Vox perc
+- Vox harm
+- Vox lead
+- 21-guitar_A4_very-long_piano_normal
+- Audio
+- Ambiance
+- Audio
+- Audio
+- Audio
+- Audio
+- A-Long Reverb
+- B-Short Reverb
+- C-Delay - Console 1
+
+## Layout
+
+- `bird/` — one generated `.bird` per arrangement: its sections, tracks and clips as readable notation. Rewritten on every save; edits belong in the app.
+- `entities/` — content keyed by stable id (clips, plugins, automation, channels). Each file stays whole until it grows large, then transparently shards into `entities/<type>/NN.json` so merges stay size-independent.
+- `spaces/` — projections that place entities (arrangement rows, mixer bus) plus per-user workspaces under `spaces/users/<id>.json` (open tabs, active tab, playback scope).
+- `state/` — global project state (transport, settings, sections, …).
+- `samples/` & `visuals/` — media payloads, stored in R2 (see `manifest.json`).
