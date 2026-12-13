@@ -20,7 +20,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tab": {
       "id": "tab",
@@ -31,7 +35,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tac": {
       "id": "tac",
@@ -39,10 +47,15 @@
       "trackType": "audio",
       "auditionLane": null,
       "takeLaneCount": 0,
-      "audioFlipped": false,
+      "dubTrackId": "wmr",
+      "audioFlipped": true,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "frozen",
+        "clipId": "howt"
+      }
     },
     "tad": {
       "id": "tad",
@@ -53,7 +66,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tae": {
       "id": "tae",
@@ -64,7 +81,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "taf": {
       "id": "taf",
@@ -75,7 +96,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tag": {
       "id": "tag",
@@ -86,7 +111,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tah": {
       "id": "tah",
@@ -97,7 +126,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tai": {
       "id": "tai",
@@ -108,7 +141,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "taj": {
       "id": "taj",
@@ -119,7 +156,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tak": {
       "id": "tak",
@@ -130,7 +171,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tal": {
       "id": "tal",
@@ -141,7 +186,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tam": {
       "id": "tam",
@@ -152,7 +201,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tan": {
       "id": "tan",
@@ -163,7 +216,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tao": {
       "id": "tao",
@@ -174,7 +231,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tap": {
       "id": "tap",
@@ -185,7 +246,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "taq": {
       "id": "taq",
@@ -196,7 +261,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tar": {
       "id": "tar",
@@ -207,7 +276,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tas": {
       "id": "tas",
@@ -218,7 +291,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tat": {
       "id": "tat",
@@ -229,7 +306,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "tau": {
       "id": "tau",
@@ -240,7 +321,11 @@
       "audioFlipped": false,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0
+      "audioTakeLaneCount": 0,
+      "freeze": {
+        "state": "rendering",
+        "job": 0
+      }
     },
     "raa": {
       "id": "raa",
@@ -336,6 +421,16 @@
       "dubState": "empty",
       "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
+    },
+    "wmr": {
+      "id": "wmr",
+      "name": "Bass [dub]",
+      "trackType": "dub",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
     }
   },
   "trackOrder": [
@@ -343,6 +438,7 @@
     "gzo",
     "tab",
     "tac",
+    "wmr",
     "tad",
     "tae",
     "crc",

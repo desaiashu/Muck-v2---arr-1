@@ -1,3 +1,61 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "parentTrackId": "tac",
+      "dubTrack": {
+        "id": "wmr",
+        "name": "Bass [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    }
+  ],
+  "freezes": [
+    {
+      "trackId": "tac",
+      "clip": {
+        "id": "howt",
+        "trackId": "tac",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 544.7003472222223,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Bass_freeze_1797120068386.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 12858500,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    }
+  ]
 }
