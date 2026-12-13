@@ -29,6 +29,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "tac": {
@@ -50,6 +51,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "tae": {
@@ -60,6 +62,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "taf": {
@@ -80,6 +83,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "tah": {
@@ -150,6 +154,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "tao": {
@@ -170,6 +175,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "taq": {
@@ -250,6 +256,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "eey": {
@@ -290,6 +297,7 @@
       "takeLaneCount": 0,
       "audioFlipped": false,
       "dubState": "empty",
+      "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0
     },
     "ffd": {
