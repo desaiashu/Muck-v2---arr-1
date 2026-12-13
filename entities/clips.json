@@ -3992,5 +3992,39 @@
       "amount": 0.0,
       "mode": "eighth"
     }
+  },
+  "xkix": {
+    "id": "xkix",
+    "trackId": "tah",
+    "name": "Freeze",
+    "startBeat": 0.0,
+    "lengthBeats": 624.3858756944444,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/frozen/Shaker_freeze_1797121131340.wav",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 14739601,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 122.0,
+      "sourceBpmOrigin": "Inherited",
+      "beatGrid": null,
+      "beatGridUserEdited": false,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
   }
 }
