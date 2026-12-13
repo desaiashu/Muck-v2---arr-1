@@ -3,6 +3,10 @@
     "sha256": "c57514a132e1aa7ee200190a88db531549a9394d86c462b819636544576734fd",
     "bytes": 79739092
   },
+  "samples/frozen/21-guitar_A4_very-long_piano_normal_freeze_1797120582782.wav": {
+    "sha256": "243fcf69286a3b65302f8479848149d0e2e3183b1b9ee212f2b4a1e6b78394a6",
+    "bytes": 105921980
+  },
   "samples/frozen/5-Monoment_Bass_freeze_1797120344937.wav": {
     "sha256": "fb2c4b688b96db4364ac56ed62e434ad9eda037d8b35723c6c5ac67c78eb44fd",
     "bytes": 108935692
