@@ -333,6 +333,27 @@
       "feedback": false
     },
     {
+      "trackId": "skp",
+      "returnId": "raa",
+      "gain": 0.10000000894069672,
+      "preFader": true,
+      "feedback": false
+    },
+    {
+      "trackId": "skp",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "skp",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
       "trackId": "taa",
       "returnId": "raa",
       "gain": 0.0035481336526572704,

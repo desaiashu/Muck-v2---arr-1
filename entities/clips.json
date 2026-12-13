@@ -3788,5 +3788,39 @@
       "amount": 0.0,
       "mode": "eighth"
     }
+  },
+  "ijpd": {
+    "id": "ijpd",
+    "trackId": "tan",
+    "name": "Freeze",
+    "startBeat": 0.0,
+    "lengthBeats": 575.5089902777778,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/frozen/Vox_harm_freeze_1797120471898.wav",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 13585786,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 122.0,
+      "sourceBpmOrigin": "Inherited",
+      "beatGrid": null,
+      "beatGridUserEdited": false,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
   }
 }

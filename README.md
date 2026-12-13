@@ -6,8 +6,8 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 122 BPM |
 | Meter | 4/4 |
-| Tracks | 33 |
-| Clips | 68 |
+| Tracks | 34 |
+| Clips | 69 |
 | Plugins | 83 |
 | Automation lanes | 1 |
 
@@ -35,6 +35,7 @@ A [Songbird](https://tivra.com) project.
 - Vox
 - Vox perc
 - Vox harm
+- Vox harm [dub]
 - Vox lead
 - 21-guitar_A4_very-long_piano_normal
 - Audio

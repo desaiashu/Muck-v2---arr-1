@@ -215,13 +215,14 @@
       "trackType": "audio",
       "auditionLane": null,
       "takeLaneCount": 0,
-      "audioFlipped": false,
+      "dubTrackId": "skp",
+      "audioFlipped": true,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0,
       "freeze": {
-        "state": "rendering",
-        "job": 4
+        "state": "frozen",
+        "clipId": "ijpd"
       }
     },
     "tao": {
@@ -453,6 +454,16 @@
       "audioFlipped": false,
       "dubState": "empty",
       "audioTakeLaneCount": 0
+    },
+    "skp": {
+      "id": "skp",
+      "name": "Vox harm [dub]",
+      "trackType": "dub",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
     }
   },
   "trackOrder": [
@@ -478,6 +489,7 @@
     "ffd",
     "tam",
     "tan",
+    "skp",
     "tao",
     "tap",
     "taq",
@@ -496,14 +508,16 @@
       "members": [
         "taf",
         "tag"
-      ]
+      ],
+      "collapsed": true
     },
     "gzo": {
       "id": "gzo",
       "members": [
         "tab",
         "tac"
-      ]
+      ],
+      "collapsed": true
     },
     "crc": {
       "id": "crc",
@@ -511,7 +525,8 @@
         "eey",
         "tah",
         "tai"
-      ]
+      ],
+      "collapsed": true
     },
     "gmr": {
       "id": "gmr",
@@ -519,7 +534,8 @@
         "taj",
         "tak",
         "tal"
-      ]
+      ],
+      "collapsed": true
     },
     "ffd": {
       "id": "ffd",
