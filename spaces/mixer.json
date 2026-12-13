@@ -228,6 +228,27 @@
       "feedback": false
     },
     {
+      "trackId": "dtq",
+      "returnId": "raa",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "dtq",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "dtq",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
       "trackId": "ffd",
       "returnId": "raa",
       "gain": 0.003981071058660746,
