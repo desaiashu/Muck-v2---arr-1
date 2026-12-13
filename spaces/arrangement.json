@@ -319,13 +319,14 @@
       "trackType": "audio",
       "auditionLane": null,
       "takeLaneCount": 0,
-      "audioFlipped": false,
+      "dubTrackId": "qld",
+      "audioFlipped": true,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0,
       "freeze": {
-        "state": "rendering",
-        "job": 0
+        "state": "frozen",
+        "clipId": "vbzj"
       }
     },
     "tau": {
@@ -618,6 +619,16 @@
       "audioFlipped": false,
       "dubState": "empty",
       "audioTakeLaneCount": 0
+    },
+    "qld": {
+      "id": "qld",
+      "name": "Audio [dub]",
+      "trackType": "dub",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
     }
   },
   "trackOrder": [
@@ -664,6 +675,7 @@
     "tar",
     "tas",
     "tat",
+    "qld",
     "tau",
     "bkc",
     "raa",
