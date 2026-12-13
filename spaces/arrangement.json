@@ -246,13 +246,14 @@
       "trackType": "midi",
       "auditionLane": null,
       "takeLaneCount": 0,
-      "audioFlipped": false,
+      "dubTrackId": "gyy",
+      "audioFlipped": true,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0,
       "freeze": {
-        "state": "rendering",
-        "job": 0
+        "state": "frozen",
+        "clipId": "hudn"
       }
     },
     "taq": {
@@ -464,6 +465,16 @@
       "audioFlipped": false,
       "dubState": "empty",
       "audioTakeLaneCount": 0
+    },
+    "gyy": {
+      "id": "gyy",
+      "name": "21-guitar_A4_very-long_piano_normal [dub]",
+      "trackType": "dub",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
     }
   },
   "trackOrder": [
@@ -492,6 +503,7 @@
     "skp",
     "tao",
     "tap",
+    "gyy",
     "taq",
     "fhu",
     "tar",
