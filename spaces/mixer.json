@@ -900,6 +900,27 @@
       "feedback": false
     },
     {
+      "trackId": "tbh",
+      "returnId": "raa",
+      "gain": 0.0035481336526572704,
+      "preFader": true,
+      "feedback": false
+    },
+    {
+      "trackId": "tbh",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "tbh",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
       "trackId": "wmr",
       "returnId": "raa",
       "gain": 0.0,
