@@ -6,8 +6,8 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 122 BPM |
 | Meter | 4/4 |
-| Tracks | 43 |
-| Clips | 78 |
+| Tracks | 44 |
+| Clips | 79 |
 | Plugins | 83 |
 | Automation lanes | 1 |
 
@@ -32,6 +32,7 @@ A [Songbird](https://tivra.com) project.
 - Shaker
 - Shaker [dub]
 - Shk2
+- Shk2 [dub]
 - 13-Group
 - Pad
 - Low stab
