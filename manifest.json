@@ -43,6 +43,10 @@
     "sha256": "c0f7a4662c1203d745a54b59a8433fdc16636a31d0573888d0641c31e87e8fa0",
     "bytes": 108686356
   },
+  "samples/frozen/Vox_lead_freeze_1797121329918.wav": {
+    "sha256": "fa559c1a8635193525b8f99f5424c4cf64ad6e3aad3986eb2894f585c4a007e9",
+    "bytes": 105892964
+  },
   "samples/frozen/Vox_perc_freeze_1797121238677.wav": {
     "sha256": "6324fd601cd4c39c64972e376ac60224b503fd77389896cbd8764856dcf54b16",
     "bytes": 102825004
