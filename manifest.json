@@ -3,5 +3,9 @@
     "sha256": "c57514a132e1aa7ee200190a88db531549a9394d86c462b819636544576734fd",
     "bytes": 79739092
   },
+  "samples/frozen/Bass_freeze_1797120068386.wav": {
+    "sha256": "417e4ecd2bb47fe98345c23dac43a485947441701639627ed35574df807f6747",
+    "bytes": 102868068
+  },
   "schemaVersion": 7
 }
