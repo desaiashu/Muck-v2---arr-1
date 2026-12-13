@@ -181,6 +181,24 @@
       "audioTakeLaneCount": 0
     },
     {
+      "parentTrackId": "tak",
+      "dubTrack": {
+        "id": "byh",
+        "name": "Low stab [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
       "parentTrackId": "tal",
       "dubTrack": {
         "id": "zwm",
@@ -656,6 +674,43 @@
           "sampleRate": 48000.0,
           "channels": 2,
           "lengthSamples": 14740771,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tak",
+      "clip": {
+        "id": "rhkk",
+        "trackId": "tak",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 576.5097291666667,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Low_stab_freeze_1797121721359.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13609410,
           "timeStretchMode": "Signalsmith",
           "sourceBpm": 122.0,
           "sourceBpmOrigin": "Inherited",

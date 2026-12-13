@@ -177,13 +177,14 @@
       "trackType": "audio",
       "auditionLane": null,
       "takeLaneCount": 0,
-      "audioFlipped": false,
+      "dubTrackId": "byh",
+      "audioFlipped": true,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0,
       "freeze": {
-        "state": "rendering",
-        "job": 0
+        "state": "frozen",
+        "clipId": "rhkk"
       }
     },
     "tal": {
@@ -607,6 +608,16 @@
       "audioFlipped": false,
       "dubState": "empty",
       "audioTakeLaneCount": 0
+    },
+    "byh": {
+      "id": "byh",
+      "name": "Low stab [dub]",
+      "trackType": "dub",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
     }
   },
   "trackOrder": [
@@ -635,6 +646,7 @@
     "taj",
     "kgm",
     "tak",
+    "byh",
     "tal",
     "zwm",
     "ffd",
