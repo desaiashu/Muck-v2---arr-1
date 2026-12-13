@@ -375,6 +375,27 @@
       "feedback": false
     },
     {
+      "trackId": "kgm",
+      "returnId": "raa",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "kgm",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "kgm",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
       "trackId": "kzc",
       "returnId": "raa",
       "gain": 0.0,

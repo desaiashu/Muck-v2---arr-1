@@ -35,31 +35,31 @@ tracks
     type midi
   22 Pad |taj
     type audio
-  23 Low stab |tak
+  24 Low stab |tak
     type audio
-  24 High stab |tal
+  25 High stab |tal
     type audio
-  26 Vox |ffd
+  27 Vox |ffd
     type midi
-  27 Vox perc |tam
+  28 Vox perc |tam
     type audio
-  29 Vox harm |tan
+  30 Vox harm |tan
     type audio
-  31 Vox lead |tao
+  32 Vox lead |tao
     type audio
-  33 21-guitar_A4_very-long_piano_normal |tap
+  34 21-guitar_A4_very-long_piano_normal |tap
     type midi
-  35 Audio |taq
+  36 Audio |taq
     type audio
-  36 Ambiance |fhu
+  37 Ambiance |fhu
     type midi
-  37 Audio |tar
+  38 Audio |tar
     type audio
-  38 Audio |tas
+  39 Audio |tas
     type audio
-  39 Audio |tat
+  40 Audio |tat
     type audio
-  40 Audio |tau
+  41 Audio |tau
     type audio
 
 sec song
@@ -234,7 +234,7 @@ sec song
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Ebm Pad.aif'
       o 8:0
       g 3.90
-  trk 23 Low stab |tak
+  trk 24 Low stab |tak
     c 40:0 46:0 |zabj
       lp 0:0 24:0
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-2.aif'
@@ -243,7 +243,7 @@ sec song
       lp 0:0 24:0
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-2.aif'
       g 3.90
-  trk 24 High stab |tal
+  trk 25 High stab |tal
     c 28:0 12:0 |zabl
       lp 0:0 16:0
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif'
@@ -257,7 +257,7 @@ sec song
       lp 0:0 16:0
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif'
       g 3.90
-  trk 27 Vox perc |tam
+  trk 28 Vox perc |tam
     c 48:0 40:0 |zabo
       lp 0:0 24:0
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 19-Ebm - Intro Ritalin [2023-04-26 205845].aif'
@@ -270,7 +270,7 @@ sec song
       . 0:0 48:134 64:0 65:84
       _ 0.3793 0.3793 0.4456 0.6295
       ~ lin lin lin lin
-  trk 29 Vox harm |tan
+  trk 30 Vox harm |tan
     c 56:0 32:0 |zabq
       lp 0:0 24:0
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-4.aif'
@@ -288,7 +288,7 @@ sec song
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-4.aif'
       o 2:336
       g 3.90
-  trk 31 Vox lead |tao
+  trk 32 Vox lead |tao
     c 56:0 16:0 |zabu
       lp 0:0 16:0
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
@@ -316,7 +316,7 @@ sec song
       '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
       o 8:0
       g 3.90
-  trk 33 21-guitar_A4_very-long_piano_normal |tap
+  trk 34 21-guitar_A4_very-long_piano_normal |tap
     c 72:0 14:0 |zaca
       lp 0:0 2:0
       sw xx 0.0664
@@ -372,20 +372,20 @@ sec song
       p xxd xxd xxd xxd xxd _x
         v 100 74 99 93 101 82 75 95 118 95
         n F3 F3 F3 D#3 D#3 B2 B2 D#2 D#2 D#2
-  trk 37 Audio |tar
+  trk 38 Audio |tar
     c 0:0 156:0 |zaci
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Cm - Tunis [2023-04-26 202058].aif'
-  trk 38 Audio |tas
+  trk 39 Audio |tas
     c 0:0 74:300 |zacj
       '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Gm - Rain [2023-04-26 202012].aif'
       o 0:84
     c 74:300 74:300 |zack
       '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Gm - Rain [2023-04-26 202012].aif'
       o 0:84
-  trk 39 Audio |tat
+  trk 40 Audio |tat
     c 0:0 150:258 |zacl
       '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'
-  trk 40 Audio |tau
+  trk 41 Audio |tau
     c 0:0 153:70 |zacm
       '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'

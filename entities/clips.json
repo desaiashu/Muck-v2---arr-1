@@ -4162,5 +4162,39 @@
       "amount": 0.0,
       "mode": "eighth"
     }
+  },
+  "egwd": {
+    "id": "egwd",
+    "trackId": "taj",
+    "name": "Freeze",
+    "startBeat": 0.0,
+    "lengthBeats": 624.4354381944445,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/frozen/Pad_freeze_1797121597701.wav",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 14740771,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 122.0,
+      "sourceBpmOrigin": "Inherited",
+      "beatGrid": null,
+      "beatGridUserEdited": false,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
   }
 }
