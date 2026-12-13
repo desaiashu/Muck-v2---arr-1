@@ -27,6 +27,10 @@
     "sha256": "4cd25a2ad0004cbf8367c5e50c49a35f428bb3112549e16c46a362b1048942b7",
     "bytes": 113372964
   },
+  "samples/frozen/Audio_freeze_1797121811004.wav": {
+    "sha256": "db05fc32f1b93255ba0c5a1afce824368f288e06f34dff0fe750f3353dd6a436",
+    "bytes": 109288868
+  },
   "samples/frozen/Bass_freeze_1797120068386.wav": {
     "sha256": "417e4ecd2bb47fe98345c23dac43a485947441701639627ed35574df807f6747",
     "bytes": 102868068
