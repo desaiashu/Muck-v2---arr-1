@@ -35,6 +35,10 @@
     "sha256": "47aa782db7a0adbb2e4e761bf335bb0466396d3ae98fbfd68a66fe8fc89a5d29",
     "bytes": 127005148
   },
+  "samples/frozen/Low_stab_freeze_1797121721359.wav": {
+    "sha256": "27bfb1435a7ef7d5941c764ff7513a9feacee0ebee9c7735f4440db18abf39fe",
+    "bytes": 108875348
+  },
   "samples/frozen/Pad_freeze_1797121597701.wav": {
     "sha256": "9f52d128ac4829320bfffabb2e80f3393f53b93b0471211a963c5f436593dcf6",
     "bytes": 117926236
