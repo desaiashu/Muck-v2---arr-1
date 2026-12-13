@@ -6,8 +6,8 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 122 BPM |
 | Meter | 4/4 |
-| Tracks | 36 |
-| Clips | 71 |
+| Tracks | 37 |
+| Clips | 72 |
 | Plugins | 83 |
 | Automation lanes | 1 |
 
@@ -27,6 +27,7 @@ A [Songbird](https://tivra.com) project.
 - 8-Group
 - Perc
 - Perc
+- Perc [dub]
 - Shaker
 - Shk2
 - 13-Group
