@@ -55,11 +55,11 @@ tracks
     type midi
   41 Audio |tar
     type audio
-  42 Audio |tas
+  43 Audio |tas
     type audio
-  44 Audio |tat
+  45 Audio |tat
     type audio
-  46 Audio |tau
+  47 Audio |tau
     type audio
 
 sec song
@@ -376,16 +376,16 @@ sec song
     c 0:0 156:0 |zaci
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Cm - Tunis [2023-04-26 202058].aif'
-  trk 42 Audio |tas
+  trk 43 Audio |tas
     c 0:0 74:300 |zacj
       '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Gm - Rain [2023-04-26 202012].aif'
       o 0:84
     c 74:300 74:300 |zack
       '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Gm - Rain [2023-04-26 202012].aif'
       o 0:84
-  trk 44 Audio |tat
+  trk 45 Audio |tat
     c 0:0 150:258 |zacl
       '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'
-  trk 46 Audio |tau
+  trk 47 Audio |tau
     c 0:0 153:70 |zacm
       '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'
