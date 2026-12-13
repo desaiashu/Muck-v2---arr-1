@@ -221,7 +221,7 @@
       "audioTakeLaneCount": 0,
       "freeze": {
         "state": "rendering",
-        "job": 0
+        "job": 4
       }
     },
     "tao": {
