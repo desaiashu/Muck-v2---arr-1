@@ -27,6 +27,10 @@
     "sha256": "815f3a4e99c285434ffadc4275581e9060143a7f51a53efd72eb4ab068abc8de",
     "bytes": 105853980
   },
+  "samples/frozen/Kick_freeze_1797121422617.wav": {
+    "sha256": "47aa782db7a0adbb2e4e761bf335bb0466396d3ae98fbfd68a66fe8fc89a5d29",
+    "bytes": 127005148
+  },
   "samples/frozen/Perc_freeze_1797120800010.wav": {
     "sha256": "800c8a27d3bc53610f07ee06e1263a5097d64b374a1d0236fd6d97083c8111a4",
     "bytes": 123983620
