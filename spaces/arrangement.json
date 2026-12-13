@@ -325,13 +325,14 @@
       "trackType": "audio",
       "auditionLane": null,
       "takeLaneCount": 0,
-      "audioFlipped": false,
+      "dubTrackId": "bkc",
+      "audioFlipped": true,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0,
       "freeze": {
-        "state": "rendering",
-        "job": 0
+        "state": "frozen",
+        "clipId": "zquv"
       }
     },
     "raa": {
@@ -508,6 +509,16 @@
       "audioFlipped": false,
       "dubState": "empty",
       "audioTakeLaneCount": 0
+    },
+    "bkc": {
+      "id": "bkc",
+      "name": "Audio [dub]",
+      "trackType": "dub",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
     }
   },
   "trackOrder": [
@@ -546,6 +557,7 @@
     "tas",
     "tat",
     "tau",
+    "bkc",
     "raa",
     "rab",
     "rac"

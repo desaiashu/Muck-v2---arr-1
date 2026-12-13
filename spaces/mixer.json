@@ -235,6 +235,27 @@
       "feedback": false
     },
     {
+      "trackId": "bkc",
+      "returnId": "raa",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "bkc",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "bkc",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
       "trackId": "crc",
       "returnId": "raa",
       "gain": 0.009999999776482582,
