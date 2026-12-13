@@ -6,8 +6,8 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 122 BPM |
 | Meter | 4/4 |
-| Tracks | 49 |
-| Clips | 84 |
+| Tracks | 50 |
+| Clips | 85 |
 | Plugins | 83 |
 | Automation lanes | 1 |
 
@@ -55,6 +55,7 @@ A [Songbird](https://tivra.com) project.
 - Ambiance
 - Audio
 - Audio
+- Audio [dub]
 - Audio
 - Audio [dub]
 - Audio

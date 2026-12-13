@@ -389,6 +389,27 @@
       "feedback": false
     },
     {
+      "trackId": "gyh",
+      "returnId": "raa",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "gyh",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "gyh",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
       "trackId": "gyy",
       "returnId": "raa",
       "gain": 0.05432503670454025,
