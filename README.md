@@ -6,8 +6,8 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 122 BPM |
 | Meter | 4/4 |
-| Tracks | 46 |
-| Clips | 81 |
+| Tracks | 47 |
+| Clips | 82 |
 | Plugins | 83 |
 | Automation lanes | 1 |
 
@@ -50,6 +50,7 @@ A [Songbird](https://tivra.com) project.
 - 21-guitar_A4_very-long_piano_normal
 - 21-guitar_A4_very-long_piano_normal [dub]
 - Audio
+- Audio [dub]
 - Ambiance
 - Audio
 - Audio
