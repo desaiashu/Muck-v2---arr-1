@@ -6,8 +6,8 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 122 BPM |
 | Meter | 4/4 |
-| Tracks | 37 |
-| Clips | 72 |
+| Tracks | 38 |
+| Clips | 73 |
 | Plugins | 83 |
 | Automation lanes | 1 |
 
@@ -34,6 +34,7 @@ A [Songbird](https://tivra.com) project.
 - Pad
 - Low stab
 - High stab
+- High stab [dub]
 - Vox
 - Vox perc
 - Vox harm
