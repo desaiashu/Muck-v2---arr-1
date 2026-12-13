@@ -312,6 +312,27 @@
       "feedback": false
     },
     {
+      "trackId": "doi",
+      "returnId": "raa",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "doi",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "doi",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
       "trackId": "dtq",
       "returnId": "raa",
       "gain": 0.0,

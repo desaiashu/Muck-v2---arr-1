@@ -97,13 +97,14 @@
       "trackType": "audio",
       "auditionLane": null,
       "takeLaneCount": 0,
-      "audioFlipped": false,
+      "dubTrackId": "doi",
+      "audioFlipped": true,
       "dubState": "empty",
       "dubCapturePoint": "postFx",
       "audioTakeLaneCount": 0,
       "freeze": {
-        "state": "rendering",
-        "job": 0
+        "state": "frozen",
+        "clipId": "ombv"
       }
     },
     "tag": {
@@ -585,6 +586,16 @@
       "audioFlipped": false,
       "dubState": "empty",
       "audioTakeLaneCount": 0
+    },
+    "doi": {
+      "id": "doi",
+      "name": "Perc [dub]",
+      "trackType": "dub",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
     }
   },
   "trackOrder": [
@@ -602,6 +613,7 @@
     "crc",
     "eey",
     "taf",
+    "doi",
     "tag",
     "ayu",
     "tah",
