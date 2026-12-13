@@ -3,6 +3,10 @@
     "sha256": "c57514a132e1aa7ee200190a88db531549a9394d86c462b819636544576734fd",
     "bytes": 79739092
   },
+  "samples/frozen/5-Monoment_Bass_freeze_1797120344937.wav": {
+    "sha256": "fb2c4b688b96db4364ac56ed62e434ad9eda037d8b35723c6c5ac67c78eb44fd",
+    "bytes": 108935692
+  },
   "samples/frozen/6-Surge_XT_freeze_1797120199005.wav": {
     "sha256": "4b9ab533250c271aa650fbbc6c4ca9b25337a07edc4d3ec2546c8c73e51ef8a8",
     "bytes": 115511004
