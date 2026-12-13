@@ -6,8 +6,8 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 122 BPM |
 | Meter | 4/4 |
-| Tracks | 35 |
-| Clips | 70 |
+| Tracks | 36 |
+| Clips | 71 |
 | Plugins | 83 |
 | Automation lanes | 1 |
 
@@ -16,6 +16,7 @@ A [Songbird](https://tivra.com) project.
 - Kick
 - 2-Group
 - Upper bass
+- Upper bass [dub]
 - Bass
 - Bass [dub]
 - 5-Monoment Bass

@@ -835,6 +835,27 @@
       "gain": 0.0,
       "preFader": false,
       "feedback": false
+    },
+    {
+      "trackId": "wqm",
+      "returnId": "raa",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "wqm",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "wqm",
+      "returnId": "rac",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
     }
   ],
   "returns": {
