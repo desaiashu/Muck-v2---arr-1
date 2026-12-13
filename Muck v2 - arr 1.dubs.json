@@ -1,0 +1,1161 @@
+{
+  "entries": [
+    {
+      "parentTrackId": "taa@0",
+      "dubTrack": {
+        "id": "tbh@0",
+        "name": "Kick [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tab@0",
+      "dubTrack": {
+        "id": "wqm@0",
+        "name": "Upper bass [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tac@0",
+      "dubTrack": {
+        "id": "wmr@0",
+        "name": "Bass [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tad@0",
+      "dubTrack": {
+        "id": "dtq@0",
+        "name": "5-Monoment Bass [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tae@0",
+      "dubTrack": {
+        "id": "aui@0",
+        "name": "6-Surge XT [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "taf@0",
+      "dubTrack": {
+        "id": "doi@0",
+        "name": "Perc [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tag@0",
+      "dubTrack": {
+        "id": "ayu@0",
+        "name": "Perc [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tah@0",
+      "dubTrack": {
+        "id": "kzc@0",
+        "name": "Shaker [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tai@0",
+      "dubTrack": {
+        "id": "clm@0",
+        "name": "Shk2 [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "taj@0",
+      "dubTrack": {
+        "id": "kgm@0",
+        "name": "Pad [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tak@0",
+      "dubTrack": {
+        "id": "byh@0",
+        "name": "Low stab [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tal@0",
+      "dubTrack": {
+        "id": "zwm@0",
+        "name": "High stab [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tam@0",
+      "dubTrack": {
+        "id": "yur@0",
+        "name": "Vox perc [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tan@0",
+      "dubTrack": {
+        "id": "skp@0",
+        "name": "Vox harm [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tao@0",
+      "dubTrack": {
+        "id": "agk@0",
+        "name": "Vox lead [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tap@0",
+      "dubTrack": {
+        "id": "gyy@0",
+        "name": "21-guitar_A4_very-long_piano_normal [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "taq@0",
+      "dubTrack": {
+        "id": "ksx@0",
+        "name": "Audio [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tar@0",
+      "dubTrack": {
+        "id": "zco@0",
+        "name": "Audio [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tas@0",
+      "dubTrack": {
+        "id": "gyh@0",
+        "name": "Audio [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tat@0",
+      "dubTrack": {
+        "id": "qld@0",
+        "name": "Audio [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    },
+    {
+      "parentTrackId": "tau@0",
+      "dubTrack": {
+        "id": "bkc@0",
+        "name": "Audio [dub]",
+        "trackType": "dub",
+        "auditionLane": null,
+        "takeLaneCount": 0,
+        "audioFlipped": false,
+        "dubState": "empty",
+        "audioTakeLaneCount": 0
+      },
+      "dubClips": [],
+      "dubState": "empty",
+      "audioFlipped": true,
+      "dubCapturePoint": "postFx",
+      "audioTakeLaneCount": 0
+    }
+  ],
+  "freezes": [
+    {
+      "trackId": "taa@0",
+      "clip": {
+        "id": "lzqj@0",
+        "trackId": "taa@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 672.5095381944444,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Kick_freeze_1797121422617.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 15875635,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tab@0",
+      "clip": {
+        "id": "djam@0",
+        "trackId": "tab@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 544.5112472222222,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Upper_bass_freeze_1797120695891.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 12854036,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tac@0",
+      "clip": {
+        "id": "howt@0",
+        "trackId": "tac@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 544.7003472222223,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Bass_freeze_1797120068386.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 12858500,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tad@0",
+      "clip": {
+        "id": "neqr@0",
+        "trackId": "tad@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 576.8292590277779,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/5-Monoment_Bass_freeze_1797120344937.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13616953,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tae@0",
+      "clip": {
+        "id": "ghih@0",
+        "trackId": "tae@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 611.6464493055555,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/6-Surge_XT_freeze_1797120199005.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 14438867,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "taf@0",
+      "clip": {
+        "id": "ombv@0",
+        "trackId": "taf@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 560.5188333333334,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Perc_freeze_1797121663209.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13231920,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tag@0",
+      "clip": {
+        "id": "raup@0",
+        "trackId": "tag@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 656.5101277777777,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Perc_freeze_1797120800010.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 15497944,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tah@0",
+      "clip": {
+        "id": "xkix@0",
+        "trackId": "tah@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 624.3858756944444,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Shaker_freeze_1797121131340.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 14739601,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tai@0",
+      "clip": {
+        "id": "pezo@0",
+        "trackId": "tai@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 560.5098104166667,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Shk2_freeze_1797121522672.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13231707,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "taj@0",
+      "clip": {
+        "id": "egwd@0",
+        "trackId": "taj@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 624.4354381944445,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Pad_freeze_1797121597701.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 14740771,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tak@0",
+      "clip": {
+        "id": "rhkk@0",
+        "trackId": "tak@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 576.5097291666667,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Low_stab_freeze_1797121721359.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13609410,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tal@0",
+      "clip": {
+        "id": "kdpa@0",
+        "trackId": "tal@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 560.5111659722222,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/High_stab_freeze_1797120917127.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13231739,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tam@0",
+      "clip": {
+        "id": "goky@0",
+        "trackId": "tam@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 544.4723173611112,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Vox_perc_freeze_1797121238677.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 12853117,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tan@0",
+      "clip": {
+        "id": "ijpd@0",
+        "trackId": "tan@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 575.5089902777778,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Vox_harm_freeze_1797120471898.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13585786,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tao@0",
+      "clip": {
+        "id": "glbw@0",
+        "trackId": "tao@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 560.7175916666666,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Vox_lead_freeze_1797121329918.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13236612,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tap@0",
+      "clip": {
+        "id": "hudn@0",
+        "trackId": "tap@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 560.8712354166667,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/21-guitar_A4_very-long_piano_normal_freeze_1797120582782.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13240239,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "taq@0",
+      "clip": {
+        "id": "iwmu@0",
+        "trackId": "taq@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 0.5083333333333333,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Audio_freeze_1797121713929.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 12000,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tar@0",
+      "clip": {
+        "id": "mhzz@0",
+        "trackId": "tar@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 624.5085111111111,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Audio_freeze_1797121851067.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 14742496,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tas@0",
+      "clip": {
+        "id": "ngrj@0",
+        "trackId": "tas@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 578.699375,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Audio_freeze_1797121811004.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 13661100,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tat@0",
+      "clip": {
+        "id": "vbzj@0",
+        "trackId": "tat@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 600.3252305555555,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Audio_freeze_1797121768912.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 14171612,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    },
+    {
+      "trackId": "tau@0",
+      "clip": {
+        "id": "zquv@0",
+        "trackId": "tau@0",
+        "name": "Freeze",
+        "startBeat": 0.0,
+        "lengthBeats": 610.3210125,
+        "offsetBeats": 0.0,
+        "source": {
+          "type": "Audio",
+          "path": "samples/frozen/Audio_freeze_1797121022037.wav",
+          "sampleRate": 48000.0,
+          "channels": 2,
+          "lengthSamples": 14407578,
+          "timeStretchMode": "Signalsmith",
+          "sourceBpm": 122.0,
+          "sourceBpmOrigin": "Inherited",
+          "beatGrid": null,
+          "beatGridUserEdited": false,
+          "gridAnchorBeat": null,
+          "gridDownbeatBeat": 0.0
+        },
+        "araEnabled": false,
+        "araBypassed": false,
+        "gain": 1.0,
+        "fadeInBeats": 0.0,
+        "fadeOutBeats": 0.0,
+        "fadeCurve": 1.0,
+        "loopEnabled": false,
+        "reversed": false,
+        "swing": {
+          "amount": 0.0,
+          "mode": "eighth"
+        }
+      }
+    }
+  ]
+}

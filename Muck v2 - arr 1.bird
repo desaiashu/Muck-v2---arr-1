@@ -1,0 +1,391 @@
+sig
+  bpm 122
+  system 12tet western
+  scale C chromatic
+
+arr
+  song 168 |kbe@0
+
+tracks
+  1 Kick |taa@0
+    type audio
+  3 2-Group |gzo@0
+    type midi
+  4 Upper bass |tab@0
+    type audio
+  6 Bass |tac@0
+    type audio
+  8 5-Monoment Bass |tad@0
+    type midi
+  10 6-Surge XT |tae@0
+    type midi
+  12 7-Group |crc@0
+    type midi
+  13 8-Group |eey@0
+    type midi
+  14 Perc |taf@0
+    type audio
+  16 Perc |tag@0
+    type audio
+  18 Shaker |tah@0
+    type audio
+  20 Shk2 |tai@0
+    type audio
+  22 13-Group |gmr@0
+    type midi
+  23 Pad |taj@0
+    type audio
+  25 Low stab |tak@0
+    type audio
+  27 High stab |tal@0
+    type audio
+  29 Vox |ffd@0
+    type midi
+  30 Vox perc |tam@0
+    type audio
+  32 Vox harm |tan@0
+    type audio
+  34 Vox lead |tao@0
+    type audio
+  36 21-guitar_A4_very-long_piano_normal |tap@0
+    type midi
+  38 Audio |taq@0
+    type audio
+  40 Ambiance |fhu@0
+    type midi
+  41 Audio |tar@0
+    type audio
+  43 Audio |tas@0
+    type audio
+  45 Audio |tat@0
+    type audio
+  47 Audio |tau@0
+    type audio
+
+sec song
+  trk 1 Kick |taa@0
+    c 4:0 28:0 |zaaa@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Kick.aif'
+      o 4:0 1.785s
+      g 3.90
+    c 40:0 46:0 |zaab@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Kick.aif'
+      o 0:0 1.79s
+      g 3.90
+    c 104:0 64:0 |zaac@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Kick.aif'
+      o 0:0 1.79s
+      g 3.90
+  trk 4 Upper bass |tab@0
+    c 16:0 16:0 |zaad@0
+      lp 0:0 4:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif'
+      o 0:0 12s
+      g 3.90
+    c 48:0 40:0 |zaae@0
+      lp 0:0 4:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif'
+      o 0:0 12s
+      g 3.90
+    c 120:0 16:0 |zaaf@0
+      lp 0:0 0:192
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif'
+      o 0:0 24s
+      g 6.98
+  trk 6 Bass |tac@0
+    c 16:0 16:0 |zaag@0
+      lp 0:0 4:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif'
+      g 3.90
+    c 48:0 40:0 |zaah@0
+      lp 0:0 4:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif'
+      g 3.90
+    c 104:0 32:0 |zaai@0
+      lp 0:0 4:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif'
+      g 3.90
+  trk 8 5-Monoment Bass |tad@0
+    c 12:0 20:0 |zaaj@0
+      lp 0:0 0:192
+      p x x x x x x x x _w19 _h
+        v 100
+        n F3 F2 F3 F2 F2 F3 F2 F3
+    c 40:0 48:0 |zaak@0
+      lp 0:0 0:192
+      p x x x x x x x x _w47 _h
+        v 100
+        n F3 F2 F3 F2 F2 F3 F2 F3
+    c 104:0 40:0 |zaal@0
+      lp 0:0 0:192
+      p x x x x x x x x _w39 _h
+        v 100
+        n F3 F2 F3 F2 F2 F3 F2 F3
+  trk 10 6-Surge XT |tae@0
+    c 0:0 32:0 |zaam@0
+      lp 0:0 2:0
+      p ww _w30
+        v 100
+        n D#2
+    c 40:0 63:192 |zaan@0
+      lp 0:0 2:0
+      p ww _w61 _h
+        v 100
+        n D#2
+    c 104:0 48:0 |zaao@0
+      lp 0:0 2:0
+      p ww _w46
+        v 100
+        n D#2
+  trk 14 Perc |taf@0
+    c 16:0 24:0 |zaap@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 0:0 2s
+      g 3.90
+    c 40:0 46:0 |zaaq@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 0:0 2s
+      g 3.90
+    c 100:0 3:192 |zaar@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 12:0 2s
+      g 3.90
+    c 104:0 36:0 |zaas@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 0:0 2s
+      g 3.90
+  trk 16 Perc |tag@0
+    c 16:0 24:0 |zaat@0
+      lp 8:0 12:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 8:0 2s
+      g 3.90
+    c 40:0 46:0 |zaau@0
+      lp 8:0 12:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 8:0 2s
+      g 3.90
+    c 100:0 3:192 |zaav@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 12:0 2s
+      g 3.90
+    c 112:0 28:0 |zaaw@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 8:0 2s
+      g 3.90
+    c 152:0 12:0 |zaax@0
+      lp 8:0 12:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Percussion.aif'
+      o 8:0 2s
+      g 1.88
+  trk 18 Shaker |tah@0
+    c 7:372 32:12 |zaay@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-1.aif'
+      o 7:372
+      g 3.19
+    c 40:0 46:0 |zaaz@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-1.aif'
+      g 3.19
+    c 96:0 7:192 |zaba@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-1.aif'
+      o 8:0
+      g 2.53
+    c 119:0 37:0 |zabb@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-1.aif'
+      o 15:0
+      g 3.19
+    c 156:0 8:0 |zabc@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-1.aif'
+      o 4:0
+      g 3.19
+  trk 20 Shk2 |tai@0
+    c 40:0 46:0 |zabd@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-3.aif'
+      g 3.90
+    c 88:0 16:0 |zabe@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-3.aif'
+      g 3.90
+    c 104:0 36:0 |zabf@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-3.aif'
+      o 16:0
+      g 3.90
+  trk 23 Pad |taj@0
+    c 24:0 16:0 |zabg@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Ebm Pad.aif'
+      g 3.90
+    c 40:0 64:0 |zabh@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Ebm Pad.aif'
+      g 3.90
+    c 120:0 36:0 |zabi@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Ebm Pad.aif'
+      o 8:0
+      g 3.90
+  trk 25 Low stab |tak@0
+    c 40:0 46:0 |zabj@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-2.aif'
+      g 3.90
+    c 112:0 32:0 |zabk@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-2.aif'
+      g 3.90
+  trk 27 High stab |tal@0
+    c 28:0 12:0 |zabl@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif'
+      o 12:0
+      g 3.90
+    c 40:0 46:0 |zabm@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif'
+      g 3.90
+    c 120:0 20:0 |zabn@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif'
+      g 3.90
+  trk 30 Vox perc |tam@0
+    c 48:0 40:0 |zabo@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 19-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      o 8:0
+      g 3.90
+    c 112:0 24:0 |zabp@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 19-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      g 3.90
+    auto volume
+      . 0:0 48:134 64:0 65:84
+      _ 0.3793 0.3793 0.4456 0.6295
+      ~ lin lin lin lin
+  trk 32 Vox harm |tan@0
+    c 56:0 32:0 |zabq@0
+      lp 0:0 24:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-4.aif'
+      o 16:0
+      g 3.90
+    c 91:192 2:252 |zabr@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-4.aif'
+      o 3:0
+      g 3.90
+    c 94:192 1:105 |zabs@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-4.aif'
+      o 5:375
+      g 3.90
+    c 139:144 4:144 |zabt@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 Audio-4.aif'
+      o 2:336
+      g 3.90
+  trk 34 Vox lead |tao@0
+    c 56:0 16:0 |zabu@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      o 0:2
+      g 3.90
+    c 74:0 2:0 |zabv@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      o 2:2
+      g 3.90
+    c 78:0 2:0 |zabw@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      o 6:2
+      g 3.90
+    c 82:0 2:0 |zabx@0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      o 10:2
+      g 3.90
+    c 86:0 2:0 |zaby@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      o 14:2
+      g 3.90
+    c 128:0 12:0 |zabz@0
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Live Set/Live Set 2023 Project/Bounces/Muck/Muck v2 5-Ebm - Intro Ritalin [2023-04-26 205845].aif'
+      o 8:0
+      g 3.90
+  trk 36 21-guitar_A4_very-long_piano_normal |tap@0
+    c 72:0 14:0 |zaca@0
+      lp 0:0 2:0
+      sw xx 0.0664
+      p xx~s _s xxd xxd _xxd xxd _x xx~s _s xxd xxd _xxd xxd _w12 _x
+        v 100 74 99 101 82 75 95 95
+        n F3 F3 F3 D#3 B2 B2 D#2 A#2
+        t 1:12 . . . 0:11 -1:-1 . -1:-1
+      p _h _x xxd _hd _x xxd _w12 _q
+        v 93 118
+        n D#3 F2
+    c 86:0 2:0 |zacb@0
+      sw xx 0.0664
+      p xxd xxd xxd xxd xxd _x
+        v 100 74 99 93 101 82 75 95 118 95
+        n F3 F3 F3 D#3 D#3 B2 B2 D#2 D#2 D#2
+    c 104:0 14:0 |zacc@0
+      lp 0:0 2:0
+      sw xx 0.0664
+      p xxd xxd xxd _xxd xxd _x xxd xxd _xxd xxd xxd _w12 _x
+        v 100 74 99 101 82 75 118 95
+        n F3 F3 F3 D#3 B2 B2 F2 A#2
+      p _h _x xxd _h _xx xxd _w12 _qd _x
+        v 93 95
+        n D#3 D#2
+    c 118:0 2:0 |zacd@0
+      sw xx 0.0664
+      p xxd xxd xxd xxd xxd _x
+        v 100 74 99 93 101 82 75 95 118 95
+        n F3 F3 F3 D#3 D#3 B2 B2 D#2 D#2 D#2
+    c 120:0 6:0 |zace@0
+      lp 0:0 2:0
+      sw xx 0.0664
+      p xx~s _s xxd xxd _xxd xxd _x xxd xxd xxd _xxd xxd _w4 _x
+        v 100 74 99 101 82 75 95 95
+        n F3 F3 F3 D#3 B2 B2 D#2 A#2
+        t 0:11 -1:-1 . . . . . .
+      p _h _x xxd _hd _x xxd _w4 _q
+        v 93 118
+        n D#3 F2
+    c 126:0 2:0 |zacf@0
+      sw xx 0.0664
+      p xxd xxd xxd xxd xxd _x
+        v 100 74 99 93 101 82 75 95 118 95
+        n F3 F3 F3 D#3 D#3 B2 B2 D#2 D#2 D#2
+    c 128:0 10:0 |zacg@0
+      lp 0:0 2:0
+      sw xx 0.0664
+      p xxd _xxd xxd xxd xxd _x xxd xxd xxd xxd xxd _w8 _x
+        v 100 99 93 101 82 75 95 118 95
+        n F3 F3 D#3 D#3 B2 B2 D#2 F2 A#2
+    c 138:0 2:0 |zach@0
+      sw xx 0.0664
+      p xxd xxd xxd xxd xxd _x
+        v 100 74 99 93 101 82 75 95 118 95
+        n F3 F3 F3 D#3 D#3 B2 B2 D#2 D#2 D#2
+  trk 41 Audio |tar@0
+    c 0:0 156:0 |zaci@0
+      lp 0:0 16:0
+      '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Cm - Tunis [2023-04-26 202058].aif'
+  trk 43 Audio |tas@0
+    c 0:0 74:300 |zacj@0
+      '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Gm - Rain [2023-04-26 202012].aif'
+      o 0:84
+    c 74:300 74:300 |zack@0
+      '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Gm - Rain [2023-04-26 202012].aif'
+      o 0:84
+  trk 45 Audio |tat@0
+    c 0:0 150:258 |zacl@0
+      '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'
+  trk 47 Audio |tau@0
+    c 0:0 153:70 |zacm@0
+      '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'
