@@ -193,6 +193,27 @@
   },
   "sends": [
     {
+      "trackId": "aui",
+      "returnId": "raa",
+      "gain": 0.0070794569328427315,
+      "preFader": true,
+      "feedback": false
+    },
+    {
+      "trackId": "aui",
+      "returnId": "rab",
+      "gain": 0.0,
+      "preFader": false,
+      "feedback": false
+    },
+    {
+      "trackId": "aui",
+      "returnId": "rac",
+      "gain": 0.0676082968711853,
+      "preFader": true,
+      "feedback": false
+    },
+    {
       "trackId": "crc",
       "returnId": "raa",
       "gain": 0.009999999776482582,
