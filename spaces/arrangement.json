@@ -315,22 +315,6 @@
         "clipId": "ngrj"
       }
     },
-    "tat": {
-      "id": "tat",
-      "name": "Audio",
-      "trackType": "audio",
-      "auditionLane": null,
-      "takeLaneCount": 0,
-      "dubTrackId": "qld",
-      "audioFlipped": true,
-      "dubState": "empty",
-      "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0,
-      "freeze": {
-        "state": "frozen",
-        "clipId": "vbzj"
-      }
-    },
     "tau": {
       "id": "tau",
       "name": "Audio",
@@ -622,16 +606,6 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "qld": {
-      "id": "qld",
-      "name": "Audio [dub]",
-      "trackType": "dub",
-      "auditionLane": null,
-      "takeLaneCount": 0,
-      "audioFlipped": false,
-      "dubState": "empty",
-      "audioTakeLaneCount": 0
-    },
     "gyh": {
       "id": "gyh",
       "name": "Audio [dub]",
@@ -698,8 +672,6 @@
     "zco",
     "tas",
     "gyh",
-    "tat",
-    "qld",
     "tau",
     "bkc",
     "raa",

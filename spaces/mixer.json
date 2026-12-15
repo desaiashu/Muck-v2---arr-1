@@ -501,27 +501,6 @@
       "feedback": false
     },
     {
-      "trackId": "qld",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qld",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qld",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
       "trackId": "raa",
       "returnId": "raa",
       "gain": 0.0,
@@ -999,27 +978,6 @@
     },
     {
       "trackId": "tas",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tat",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tat",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tat",
       "returnId": "rac",
       "gain": 0.0,
       "preFader": false,

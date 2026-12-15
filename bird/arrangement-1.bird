@@ -57,9 +57,7 @@ tracks
     type audio
   43 Audio |tas
     type audio
-  45 Audio |tat
-    type audio
-  47 Audio |tau
+  45 Audio |tau
     type audio
 
 sec song
@@ -383,9 +381,6 @@ sec song
     c 74:300 74:300 |zack
       '/Users/Ashu/Desktop/Studio Collective/Live Set/Samples from '18-'22/Loops from Live Set/Texture/Ambiance/Gm - Rain [2023-04-26 202012].aif'
       o 0:84
-  trk 45 Audio |tat
-    c 0:0 150:258 |zacl
-      '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'
-  trk 47 Audio |tau
+  trk 45 Audio |tau
     c 0:0 153:70 |zacm
       '/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav'
