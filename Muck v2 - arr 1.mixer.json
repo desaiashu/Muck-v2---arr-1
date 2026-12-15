@@ -304,38 +304,6 @@
       "channelFormat": "stereo",
       "monoSource": "sum"
     },
-    "tat@0": {
-      "sendMode": "post",
-      "gain": 1.0,
-      "pan": 0.0,
-      "inputGainDb": 0.0,
-      "preampModel": "clean",
-      "muted": true,
-      "solo": false,
-      "spatial": {
-        "azimuth": 0.0,
-        "elevation": 0.0,
-        "distance": 1.0
-      },
-      "channelFormat": "stereo",
-      "monoSource": "sum"
-    },
-    "tau@0": {
-      "sendMode": "post",
-      "gain": 1.0,
-      "pan": 0.0,
-      "inputGainDb": 0.0,
-      "preampModel": "clean",
-      "muted": true,
-      "solo": false,
-      "spatial": {
-        "azimuth": 0.0,
-        "elevation": 0.0,
-        "distance": 1.0
-      },
-      "channelFormat": "stereo",
-      "monoSource": "sum"
-    },
     "eey@0": {
       "gain": 1.0,
       "pan": 0.0,
@@ -557,22 +525,6 @@
       "channelFormat": "stereo",
       "monoSource": "sum"
     },
-    "bkc@0": {
-      "sendMode": "post",
-      "gain": 1.0,
-      "pan": 0.0,
-      "inputGainDb": 0.0,
-      "preampModel": "clean",
-      "muted": true,
-      "solo": false,
-      "spatial": {
-        "azimuth": 0.0,
-        "elevation": 0.0,
-        "distance": 1.0
-      },
-      "channelFormat": "stereo",
-      "monoSource": "sum"
-    },
     "kzc@0": {
       "sendMode": "post",
       "gain": 1.9952624,
@@ -708,22 +660,6 @@
       "inputGainDb": 0.0,
       "preampModel": "clean",
       "muted": false,
-      "solo": false,
-      "spatial": {
-        "azimuth": 0.0,
-        "elevation": 0.0,
-        "distance": 1.0
-      },
-      "channelFormat": "stereo",
-      "monoSource": "sum"
-    },
-    "qld@0": {
-      "sendMode": "post",
-      "gain": 1.0,
-      "pan": 0.0,
-      "inputGainDb": 0.0,
-      "preampModel": "clean",
-      "muted": true,
       "solo": false,
       "spatial": {
         "azimuth": 0.0,
@@ -1017,27 +953,6 @@
       "feedback": false
     },
     {
-      "trackId": "bkc@0",
-      "returnId": "raa@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "bkc@0",
-      "returnId": "rab@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "bkc@0",
-      "returnId": "rac@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
       "trackId": "byh@0",
       "returnId": "raa@0",
       "gain": 0.0,
@@ -1256,27 +1171,6 @@
     },
     {
       "trackId": "kzc@0",
-      "returnId": "rac@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qld@0",
-      "returnId": "raa@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qld@0",
-      "returnId": "rab@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qld@0",
       "returnId": "rac@0",
       "gain": 0.0,
       "preFader": false,
@@ -1760,48 +1654,6 @@
     },
     {
       "trackId": "tas@0",
-      "returnId": "rac@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tat@0",
-      "returnId": "raa@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tat@0",
-      "returnId": "rab@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tat@0",
-      "returnId": "rac@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tau@0",
-      "returnId": "raa@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tau@0",
-      "returnId": "rab@0",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tau@0",
       "returnId": "rac@0",
       "gain": 0.0,
       "preFader": false,
