@@ -315,22 +315,6 @@
         "clipId": "ngrj"
       }
     },
-    "tau": {
-      "id": "tau",
-      "name": "Audio",
-      "trackType": "audio",
-      "auditionLane": null,
-      "takeLaneCount": 0,
-      "dubTrackId": "bkc",
-      "audioFlipped": true,
-      "dubState": "empty",
-      "dubCapturePoint": "postFx",
-      "audioTakeLaneCount": 0,
-      "freeze": {
-        "state": "frozen",
-        "clipId": "zquv"
-      }
-    },
     "raa": {
       "id": "raa",
       "name": "A-Long Reverb",
@@ -506,16 +490,6 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "bkc": {
-      "id": "bkc",
-      "name": "Audio [dub]",
-      "trackType": "dub",
-      "auditionLane": null,
-      "takeLaneCount": 0,
-      "audioFlipped": false,
-      "dubState": "empty",
-      "audioTakeLaneCount": 0
-    },
     "kzc": {
       "id": "kzc",
       "name": "Shaker [dub]",
@@ -672,8 +646,6 @@
     "zco",
     "tas",
     "gyh",
-    "tau",
-    "bkc",
     "raa",
     "rab",
     "rac"

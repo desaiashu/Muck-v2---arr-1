@@ -3597,51 +3597,6 @@
       "mode": "eighth"
     }
   },
-  "zacm": {
-    "id": "zacm",
-    "trackId": "tau",
-    "name": "01 Memories",
-    "startBeat": 0.0,
-    "lengthBeats": 612.7279663045288,
-    "offsetBeats": 0.0,
-    "source": {
-      "type": "Audio",
-      "path": "/Users/Ashu/Studio/Tivra/Muck v2 - arr 1/samples/01 Memories.wav",
-      "sampleRate": 44100.0,
-      "channels": 2,
-      "lengthSamples": 13289166,
-      "timeStretchMode": "Beats",
-      "sourceBpm": 122.00000518110349,
-      "sourceBpmOrigin": "User",
-      "beatGrid": {
-        "points": [
-          {
-            "beat": 0.0,
-            "secs": 0.0
-          },
-          {
-            "beat": 0.03125,
-            "secs": 0.015368851806331052
-          }
-        ]
-      },
-      "beatGridUserEdited": true,
-      "gridAnchorBeat": null,
-      "gridDownbeatBeat": 0.0
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": false,
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
   "howt": {
     "id": "howt",
     "trackId": "tac",
@@ -3893,40 +3848,6 @@
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 13231739,
-      "timeStretchMode": "Signalsmith",
-      "sourceBpm": 122.0,
-      "sourceBpmOrigin": "Inherited",
-      "beatGrid": null,
-      "beatGridUserEdited": false,
-      "gridAnchorBeat": null,
-      "gridDownbeatBeat": 0.0
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": false,
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
-  "zquv": {
-    "id": "zquv",
-    "trackId": "tau",
-    "name": "Freeze",
-    "startBeat": 0.0,
-    "lengthBeats": 610.3210125,
-    "offsetBeats": 0.0,
-    "source": {
-      "type": "Audio",
-      "path": "samples/frozen/Audio_freeze_1797121022037.wav",
-      "sampleRate": 48000.0,
-      "channels": 2,
-      "lengthSamples": 14407578,
       "timeStretchMode": "Signalsmith",
       "sourceBpm": 122.0,
       "sourceBpmOrigin": "Inherited",
