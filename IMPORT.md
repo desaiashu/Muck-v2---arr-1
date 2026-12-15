@@ -10,7 +10,7 @@
 - Perform: 0 lanes, 0 parts, 0 slots.
 - Automation: 1 lanes, 4 points; clip lanes 0.
 - Plugins: 83 instances, 43 with Live's saved state, 3 sidechains; sampler zones 1.
-- Samples: 15 of 15 found, referenced in place; converted to WAV in samples/: 01 Memories.m4a.
+- Samples: 15 of 15 found, referenced in place.
 
 ## AU slots pinned to their bundle
 
